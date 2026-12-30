@@ -2,20 +2,20 @@ class Tightbeam < Formula
   desc "Run and coordinate AI agents"
   homepage "https://github.com/clickety-clacks/tightbeam"
   version "0.1.18"
-  revision 8938
+  revision 8949
 
   depends_on arch: :arm64 if OS.mac?
   depends_on arch: :x86_64 if OS.linux?
   depends_on "node"
 
   on_macos do
-    url "https://github.com/clickety-clacks/tightbeam/releases/download/v0.1.18%2B8938/tightbeam-0.1.18-darwin-aarch64-a70db95.tgz"
-    sha256 "f4f1bdefa79bc1c202f9a483acfb6f597474e398a69f14641a28dc65dbfac531"
+    url "https://github.com/clickety-clacks/tightbeam/releases/download/v0.1.18%2B8949/tightbeam-0.1.18-darwin-aarch64-0172016.tgz"
+    sha256 "f00c0e8ccc5dcdb369f1efdb460421281c2b5dcdcca0b07f6a91d7d742eaf16a"
   end
 
   on_linux do
-    url "https://github.com/clickety-clacks/tightbeam/releases/download/v0.1.18%2B8938/tightbeam-0.1.18-linux-x86_64-a70db95.tgz"
-    sha256 "3e1a1826519791137101a2ed002e0a34f8487fe6f78dc15c03c89acb892f6d39"
+    url "https://github.com/clickety-clacks/tightbeam/releases/download/v0.1.18%2B8949/tightbeam-0.1.18-linux-x86_64-0172016.tgz"
+    sha256 "4f732ac6d4e97b18676f6052de31dd2dd75a52fd4ae38657343c70c172077eec"
   end
 
   def install
