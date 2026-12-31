@@ -1,28 +1,28 @@
 class HarklightAgent < Formula
   desc "Send request-bound Harklight conversations and listen for replies"
   homepage "https://github.com/clickety-clacks/harklight-agent"
-  version "0.2.58"
+  version "0.2.60"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.58/harklight-agent-0.2.58-aarch64-apple-darwin.tar.gz"
-      sha256 "e5a018b0981986907d0a6f7d0f63cca35f015ed658212c893baaca2c10c3a3ed"
+      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.60/harklight-agent-0.2.60-aarch64-apple-darwin.tar.gz"
+      sha256 "5310cbc0b7d724ff09536889061196a947afae11e7e26b76dd1e53ad1e86712a"
     end
     on_intel do
-      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.58/harklight-agent-0.2.58-x86_64-apple-darwin.tar.gz"
-      sha256 "e41c5ccb843664225d1ea4c9ee6354e85d0686d19580b3f30b710ed627d3b1bc"
+      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.60/harklight-agent-0.2.60-x86_64-apple-darwin.tar.gz"
+      sha256 "ca848a88ead2a6ae475819c8e782cd702b7c37738010fdce6c31d117cd726e9a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.58/harklight-agent-0.2.58-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4f31542c9a20c2d76f37a5185309338d614abcd46bd21c8890b0edcf05a8cded"
+      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.60/harklight-agent-0.2.60-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3e2240ef6bc44a4c8652c181ccc59cce6e4884ca25719ebc28c2c2ab5a82d576"
     end
     on_intel do
-      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.58/harklight-agent-0.2.58-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e13a9dfb1c8107712f8c29f4a84154259b320c34d1476f2b2470e5d03050634f"
+      url "https://github.com/clickety-clacks/harklight-agent/releases/download/v0.2.60/harklight-agent-0.2.60-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b156abcb7a75ea86781151518540068112b57647099a40d0c0628dff88388853"
     end
   end
 
@@ -32,6 +32,6 @@ class HarklightAgent < Formula
   end
 
   test do
-    assert_match "harklight-agent 0.2.58", shell_output("#{bin}/harklight-agent --version")
+    assert_match "harklight-agent 0.2.60", shell_output("#{bin}/harklight-agent --version")
   end
 end
